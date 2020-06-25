@@ -30,11 +30,11 @@ Jingyan’s JTM05 multi-person face recognition thermal imaging measurement modu
 ***
 ***
 
-* Color Camera Parameters	
-* *Resolution	100W Pixel
-* *Type	        Single Len Wide Dynamic Camera
-* *Focus Length	50-150cm
-* *White Balance	Auto
+Color Camera Parameters	
+Resolution	100W Pixel
+Type	        Single Len Wide Dynamic Camera
+Focus Length	50-150cm
+White Balance	Auto
 * Light	
 *         White LED for Lighting, Red, Green and Blue for status LED
 * Calibration Parameters	
