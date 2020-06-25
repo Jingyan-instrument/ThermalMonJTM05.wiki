@@ -27,11 +27,11 @@ Jingyan’s JTM05 multi-person face recognition thermal imaging measurement modu
 * * Intelligent optimization algorithm, reduces the influence of the distance between the personnel and the camera;
 * * Complete relevant documents, support the secondary development of Android APK, android APK is open-sourced in GITHUB;
 
-
+***
 ***
 
 * Color Camera Parameters	
-*         Resolution	100W Pixel
+*       Resolution	100W Pixel
 * 	Type	        Single Len Wide Dynamic Camera
 * 	Focus Length	50-150cm
 * 	White Balance	Auto
@@ -51,5 +51,6 @@ Jingyan’s JTM05 multi-person face recognition thermal imaging measurement modu
 * 	Connection 	        USB 2.0 CDC 
 * 	Installation 	        1/4 inch screw nut
 * 	JTM05 Module Size	100*60*35（mm）
-* 	Weight	                 400g
+* 	Weight	                400g
+
 
